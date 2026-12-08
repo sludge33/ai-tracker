@@ -1,0 +1,37 @@
+{
+  "res_barcelo-bavaro-beach": {
+    "resort": "Barcelo Bavaro Beach",
+    "at": "2026-11-24T20:50:12.160Z",
+    "outcome": "44 prices"
+  },
+  "res_joia-rose-hall-by-iberostar": {
+    "resort": "JOIA Rose Hall by Iberostar",
+    "at": "2026-11-30T14:12:50.374Z",
+    "outcome": "86 prices"
+  },
+  "res_serenade-all-suites": {
+    "resort": "Serenade All Suites",
+    "at": "2026-11-30T14:12:50.612Z",
+    "outcome": "blocked: HTTP 429 on booking page"
+  },
+  "res_joia-bavaro-by-iberostar": {
+    "resort": "JOIA Bavaro by Iberostar",
+    "at": "2026-11-30T14:15:22.716Z",
+    "outcome": "60 prices"
+  },
+  "res_bahia-principe-luxury-ambar": {
+    "resort": "Bahia Principe Luxury Ambar",
+    "at": "2026-11-30T14:20:00.703Z",
+    "outcome": "54 prices"
+  },
+  "res_catalonia-royal-bavaro": {
+    "resort": "Catalonia Royal Bavaro",
+    "at": "2026-12-07T14:14:57.490Z",
+    "outcome": "67 prices"
+  },
+  "res_melia-punta-cana-beach": {
+    "resort": "Melia Punta Cana Beach",
+    "at": "2026-12-07T14:14:57.252Z",
+    "outcome": "36 prices (ex-tax)"
+  }
+}

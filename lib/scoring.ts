@@ -55,7 +55,10 @@ export function pricingFor(
   const latest = sameRound.reduce((best, p) =>
     effectivePrice(p) < effectivePrice(best) ? p : best, sameRound[0]);
 
-  const earlier = rows.filter((p) => p.capturedAt.slice(0, 10) < newestDay);
+  // Refundable and non-refundable quotes are different products, so a change
+  // between them is not a price move. Unlabelled older rows still count.
+  const earlier = rows.filter((p) => p.capturedAt.slice(0, 10) < newestDay
+    && (!p.rateType || !latest.rateType || p.rateType === latest.rateType));
   let delta: number | null = null;
   if (earlier.length > 0) {
     const prevDay = earlier[earlier.length - 1].capturedAt.slice(0, 10);

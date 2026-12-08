@@ -199,6 +199,12 @@ export interface PriceSnapshot {
    * rather than being silently grossed up to something nobody quoted.
    */
   taxesIncluded: boolean;
+  /**
+   * Cancellation terms of the quoted rate. Most rows before 2026-11-24 lack it.
+   * The tracker standard is non-refundable, the lowest public price; comparing
+   * that with a refundable quote shows a drop nobody was offered.
+   */
+  rateType?: 'non-refundable' | 'refundable' | null;
   url: string | null;
   notes: string;
   capturedAt: string; // ISO timestamp
