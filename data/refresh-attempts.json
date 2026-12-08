@@ -11,8 +11,8 @@
   },
   "res_serenade-all-suites": {
     "resort": "Serenade All Suites",
-    "at": "2026-11-30T14:12:50.612Z",
-    "outcome": "blocked: HTTP 429 on booking page"
+    "at": "2026-12-08T15:22:52.740Z",
+    "outcome": "blocked: booking1 deep link (Apr 17 week) loaded a Chrome error page twice, no content or status readable; follows HTTP 429 on 2026-11-30; stopped per no-workaround rule"
   },
   "res_joia-bavaro-by-iberostar": {
     "resort": "JOIA Bavaro by Iberostar",
@@ -33,5 +33,30 @@
     "resort": "Melia Punta Cana Beach",
     "at": "2026-12-07T14:14:57.252Z",
     "outcome": "36 prices (ex-tax)"
+  },
+  "res_punta-cana-princess": {
+    "resort": "Punta Cana Princess",
+    "at": "2026-12-08T15:20:49.487Z",
+    "outcome": "16 prices"
+  },
+  "res_trs-turquesa": {
+    "resort": "TRS Turquesa",
+    "at": "2026-12-08T15:21:51.108Z",
+    "outcome": "80 prices"
+  },
+  "res_excellence-el-carmen": {
+    "resort": "Excellence El Carmen",
+    "at": "2026-12-08T15:22:11.096Z",
+    "outcome": "139 prices"
+  },
+  "res_excellence-oyster-bay": {
+    "resort": "Excellence Oyster Bay",
+    "at": "2026-12-08T15:28:58.228Z",
+    "outcome": "122 prices"
+  },
+  "res_majestic-elegance": {
+    "resort": "Majestic Elegance",
+    "at": "2026-12-08T15:32:15.657Z",
+    "outcome": "81 prices"
   }
 }
