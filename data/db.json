@@ -102,7 +102,7 @@
       "bookingUrlTemplate": "https://www.princess-hotels.com/en/bookingstep1/?idtokenprovider=100376314&lang=en&nights={nights}&checkin={checkInEUEnc}&step=1&currency=USD&parties=W3siYWR1bHRzIjoyLCJjaGlsZHJlbiI6W119XQ%3D%3D",
       "websiteUrl": "https://www.princess-hotels.com/en/punta-cana/punta-cana-princess/",
       "imageUrl": null,
-      "notes": "Engine: Mirai, idtokenprovider=100376314. Deep link honors checkin= (verified 2026-12-08 across all 9 weeks). PRICES EXCLUDE TAXES, unlike every other resort here — not directly comparable. Mirai engine; the parties= parameter hard-codes 2 adults.",
+      "notes": "Engine: Mirai, idtokenprovider=100376314. Deep link honors checkin= (verified 2026-12-08 across all 9 weeks). PRICES EXCLUDE TAXES, unlike every other resort here — not directly comparable. Mirai engine; the parties= parameter hard-codes 2 adults. Sale price = the default MyPrincess members price (-5%, shown without login); record the non-member price in notes only. Decided by Ben 2026-12-10.",
       "status": "active",
       "createdAt": "2025-01-15T12:00:00.000Z",
       "pinnedRoomId": null,
